@@ -49,7 +49,7 @@ public class ScapegoatTrace {
 
     static Node buildBalanced(java.util.List<Integer> a, int lo, int hi) {
         if (lo > hi) return null;
-        int mid = lo + (hi - lo) / 2;
+        int mid = lo + (hi - lo + 1) / 2;
         Node m = new Node(a.get(mid));
         m.left = buildBalanced(a, lo, mid - 1);
         if (m.left != null) m.left.parent = m;
